@@ -1,0 +1,346 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="4KBS富士" group-title="Japan IPTV",4KBS富士
+https://live1.jpanttv.com/jp24/playlist.m3u8?token=dwjvAQyW6uFJgouUOYrijQ&expires=1783459909
+
+#EXTINF:-1 tvg-name="4KBS东京电视台" group-title="Japan IPTV",4KBS东京电视台
+https://live1.jpanttv.com/jp23/playlist.m3u8?token=0IsTrrey1y-R6DpL6GfgxQ&expires=1783460123
+
+#EXTINF:-1 tvg-name="4KBS-TBS" group-title="Japan IPTV",4KBS-TBS
+https://live1.jpanttv.com/jp22/playlist.m3u8?token=b4Tf_sRfFt79euAcoeLdwA&expires=1783460519
+
+#EXTINF:-1 tvg-name="4KBS朝日电视台" group-title="Japan IPTV",4KBS朝日电视台
+https://live1.jpanttv.com/jp21/playlist.m3u8?token=E5H07OEhhZ4macddibyzFw&expires=1783460547
+
+#EXTINF:-1 tvg-name="4KBS日本电视台" group-title="Japan IPTV",4KBS日本电视台
+https://live1.jpanttv.com/jp20/playlist.m3u8?token=ViDVXHvWWB228G1wg4darQ&expires=1783460568
+
+#EXTINF:-1 tvg-name="NHK BSP4K" group-title="Japan IPTV",NHK BSP4K
+https://live1.jpanttv.com/jp19/playlist.m3u8?token=Wr8FI68CpXDgadYdR3nlDQ&expires=1783460943
+
+#EXTINF:-1 tvg-name="WOWOW 影院" group-title="Japan IPTV",WOWOW 影院
+https://live1.jpanttv.com/jp34/playlist.m3u8?token=3kkYJ0ZDSTP3Hnf4JRc1_w&expires=1783461646
+
+#EXTINF:-1 tvg-name="WOWOW 直播" group-title="Japan IPTV",WOWOW 直播
+https://live1.jpanttv.com/jp33/playlist.m3u8?token=q0CJG4052YRZUCtA2C0aLA&expires=1783461670
+
+#EXTINF:-1 tvg-name="WOWOW Prime" group-title="Japan IPTV",WOWOW Prime
+https://live1.jpanttv.com/jp32/playlist.m3u8?token=qzwbRDo1ltgaJRRzbeK-3g&expires=1783461688
+
+#EXTINF:-1 tvg-name="WOWOW Plus" group-title="Japan IPTV",WOWOW Plus
+https://live1.jpanttv.com/jp47/playlist.m3u8?token=oS9EIhBRl6XqmOmd_xmg_Q&expires=1783462107
+
+#EXTINF:-1 tvg-name="TBS 1频道" group-title="Japan IPTV",TBS 1频道
+https://live2.jpanttv.com/jp64/playlist.m3u8?token=TL6MSZ863Ahi_NShhvoLtA&expires=1783462345
+
+#EXTINF:-1 tvg-name="TBS 2频道" group-title="Japan IPTV",TBS 2频道
+https://live2.jpanttv.com/jp65/playlist.m3u8?token=how8e28CAbaZ1Shr2gaCXw&expires=1783462365
+
+#EXTINF:-1 tvg-name="朝日电视台1频道" group-title="Japan IPTV",朝日电视台1频道
+https://live2.jpanttv.com/jp66/playlist.m3u8?token=s5W8WyXAjUH70TL4Bxguiw&expires=1783462394
+
+#EXTINF:-1 tvg-name="朝日电视台2频道" group-title="Japan IPTV",朝日电视台2频道
+https://live2.jpanttv.com/jp67/playlist.m3u8?token=jnbaQQx4cpGIgaSuQ-EjSQ&expires=1783462412
+
+#EXTINF:-1 tvg-name="富士电视台1台" group-title="Japan IPTV",富士电视台1台
+https://live2.jpanttv.com/jp70/playlist.m3u8?token=bMIFvXIS8yrciop0YlGoWQ&expires=1783462676
+
+#EXTINF:-1 tvg-name="富士电视台2台" group-title="Japan IPTV",富士电视台2台
+https://live2.jpanttv.com/jp71/playlist.m3u8?token=z7559g6ozdbWgG2P3LRO9A&expires=1783462697
+
+#EXTINF:-1 tvg-name="富士电视台NEXT" group-title="Japan IPTV",富士电视台NEXT
+https://live2.jpanttv.com/jp72/playlist.m3u8?token=IdOGM2RKwZBWe1VsVp7P7w&expires=1783462709
+
+#EXTINF:-1 tvg-name="NHK G" group-title="Japan IPTV",NHK G
+https://live1.jpanttv.com/jp1/playlist.m3u8?token=dAK-pKocWF7pAuopOjs1uQ&expires=1783463876
+
+#EXTINF:-1 tvg-name="NHK E" group-title="Japan IPTV",NHK E
+https://live1.jpanttv.com/jp3/playlist.m3u8?token=UL-jeb8k7pW59qHgemxSjA&expires=1783463934
+
+#EXTINF:-1 tvg-name="NHK E 大阪" group-title="Japan IPTV",NHK E 大阪
+https://live1.jpanttv.com/jp12/playlist.m3u8?token=7vbX7cQh6Cj55u4HgC9swQ&expires=178346468
+
+#EXTINF:-1 tvg-name="NHK BS" group-title="Japan IPTV",NHK BS
+https://live1.jpanttv.com/jp12/playlist.m3u8?token=7vbX7cQh6Cj55u4HgC9swQ&expires=1783464689
+
+#EXTINF:-1 tvg-name="NHK BS" group-title="Japan IPTV",NHK BS
+https://live2.jpanttv.com/ch202/playlist.m3u8?token=1EUlx_xtV952sfRthsmQDA&expires=1783464878
+
+#EXTINF:-1 tvg-name="NHK World" group-title="Japan IPTV",NHK World
+https://live2.jpanttv.com/ch203/playlist.m3u8?token=t4u_F43biVhJ-RO68AzBJg&expires=1783464894
+
+#EXTINF:-1 tvg-name="NHK G 大阪" group-title="Japan IPTV",NHK G 大阪
+https://live2.jpanttv.com/ch200/playlist.m3u8?token=koxkAFj9Uznkd5Uf7CypCw&expires=1783465399
+#EXTINF:-1 tvg-name="NTV Plus" group-title="Japan IPTV",NTV Plus
+https://live2.jpanttv.com/jp68/playlist.m3u8?token=Y5upXwXHJQteNssPvtGPBw&expires=1783465242
+
+#EXTINF:-1 tvg-name="NTV G+" group-title="Japan IPTV",NTV G+
+https://live2.jpanttv.com/jp69/playlist.m3u8?token=iIZl9gCSqx1Vg0B_jV9Ktw&expires=1783465260
+
+#EXTINF:-1 tvg-name="NTV NEWS24" group-title="Japan IPTV",NTV NEWS24
+https://live2.jpanttv.com/jp98/playlist.m3u8?token=hA1V1rj-GeD6HxEcSWC04A&expires=1783465286
+
+#EXTINF:-1 tvg-name="tv asahi" group-title="Japan IPTV",tv asahi
+https://live1.jpanttv.com/jp7/playlist.m3u8?token=S8pXqnR3YCrkqbZFVfQt8A&expires=1783465695
+
+#EXTINF:-1 tvg-name="卫星剧场" group-title="Japan IPTV",卫星剧场
+https://live2.jpanttv.com/jp52/playlist.m3u8?token=aA9RoMXVyJIpCIxOoh88-Q&expires=1783465835
+
+#EXTINF:-1 tvg-name="NECO" group-title="Japan IPTV",NECO
+https://live2.jpanttv.com/jp53/playlist.m3u8?token=Yim2fHTzE9b1tV3AQzI9fg&expires=1783465949
+
+#EXTINF:-1 tvg-name="Pigoo" tvg-logo="Logos/JP83.png" group-title="Japan IPTV",pigoo
+https://live2.jpanttv.com/jp83/playlist.m3u8?token=cYttaYQXV14T2AwWXWLXqw&expires=1783466223
+#EXTINF:-1 tvg-name="MUSIC ON!TV" tvg-logo="Logos/JP88.png" group-title="Japan IPTV",MUSIC ON!TV
+https://live2.jpanttv.com/jp88/playlist.m3u8?token=vSGv_ak-_P57DssPRqVwVw&expires=1783466556
+
+#EXTINF:-1 tvg-name="日本音乐电视台" tvg-logo="Logos/JP84.png" group-title="Japan IPTV",日本音乐电视台
+https://live2.jpanttv.com/jp84/playlist.m3u8?token=jnLGSgho_pQtiKNXvtdLvQ&expires=1783473520
+
+#EXTINF:-1 tvg-name="太空淋浴电视" tvg-logo="Logos/JP85.png" group-title="Japan IPTV",太空淋浴电视
+https://live2.jpanttv.com/jp85/playlist.m3u8?token=QjX4NJyd2hint4IdQjrTEg&expires=1783473534
+
+#EXTINF:-1 tvg-name="MTV" tvg-logo="Logos/JP86.png" group-title="Japan IPTV",MTV
+https://live2.jpanttv.com/jp86/playlist.m3u8?token=4Qrjjd15hg7NHU76lDo3Pw&expires=1783473554
+
+#EXTINF:-1 tvg-name="音乐空气" tvg-logo="Logos/JP87.png" group-title="Japan IPTV",音乐空气
+https://live2.jpanttv.com/jp87/playlist.m3u8?token=PaQLlYJrTNHPoSc8B6yO6w&expires=1783473569
+
+#EXTINF:-1 tvg-name="流行歌曲频道" tvg-logo="Logos/JP89.png" group-title="Japan IPTV",流行歌曲频道
+https://live2.jpanttv.com/jp89/playlist.m3u8?token=fjUFYosYUMUZ14iikuMqiA&expires=1783473583
+
+#EXTINF:-1 tvg-name="KNTV" tvg-logo="Logos/JP102.png" group-title="Japan IPTV",KNTV
+https://live2.jpanttv.com/jp102/playlist.m3u8?token=vXwBW6B7eOQOsq_zJzD87Q&expires=1783474040
+
+#EXTINF:-1 tvg-name="KBS1" tvg-logo="Logos/CH204.png" group-title="Japan IPTV",KBS1
+https://live2.jpanttv.com/ch204/playlist.m3u8?token=uVF42F8O2kMyk5KYQl2V8g&expires=1783466756
+
+#EXTINF:-1 tvg-name="KBS2" tvg-logo="Logos/CH205.png" group-title="Japan IPTV",KBS2
+https://live2.jpanttv.com/ch205/playlist.m3u8?token=ufmuGRoqkmrzHt_SwSc-VQ&expires=1783466778
+
+#EXTINF:-1 tvg-name="MBC" tvg-logo="Logos/CH206.png" group-title="Japan IPTV",MBC
+https://live2.jpanttv.com/ch206/playlist.m3u8?token=Zhk19A7uHjvpeMTQuoleNg&expires=1783466791
+
+#EXTINF:-1 tvg-name="SBS" tvg-logo="Logos/CH207.png" group-title="Japan IPTV",SBS
+https://live2.jpanttv.com/ch207/playlist.m3u8?token=TSZmkttl8_IfHF5vpJtxcQ&expires=1783466804
+
+#EXTINF:-1 tvg-name="JCBC" tvg-logo="Logos/CH208.png" group-title="Japan IPTV",JCBC
+https://live2.jpanttv.com/ch208/playlist.m3u8?token=B54BJM_ETwwcLewp3U7DLw&expires=1783466964
+
+#EXTINF:-1 tvg-name="TVN" tvg-logo="Logos/CH209.png" group-title="Japan IPTV",TVN
+https://live2.jpanttv.com/ch209/playlist.m3u8?token=7EsNZwrhtO9pvUQAA0rNww&expires=1783466977
+
+#EXTINF:-1 tvg-name="MNET" tvg-logo="Logos/CH210.png" group-title="Japan IPTV",MNET
+https://live2.jpanttv.com/ch210/playlist.m3u8?token=qM3jyYdnKCVuVoTBPC15Ew&expires=1783466988
+
+#EXTINF:-1 tvg-name="Channel A" tvg-logo="Logos/CH211.png" group-title="Japan IPTV",Channel A
+https://live2.jpanttv.com/ch211/playlist.m3u8?token=uJxWPD1Mg84GosvnVpwWBg&expires=1783467005
+
+#EXTINF:-1 tvg-name="MBN" tvg-logo="Logos/CH212.png" group-title="Japan IPTV",MBN
+https://live2.jpanttv.com/ch212/playlist.m3u8?token=IZcNDFmuZH2iD2geOn3OmQ&expires=1783467270
+
+#EXTINF:-1 tvg-name="ENA" tvg-logo="Logos/CH213.png" group-title="Japan IPTV",ENA
+https://live2.jpanttv.com/ch213/playlist.m3u8?token=fnSeFen17LQlkQ1VAsB1Ww&expires=1783467283
+
+#EXTINF:-1 tvg-name="iHQ" tvg-logo="Logos/CH214.png" group-title="Japan IPTV",iHQ
+https://live2.jpanttv.com/ch214/playlist.m3u8?token=vWZ04d8QiMQcd2HcPoPJgg&expires=1783475440
+
+#EXTINF:-1 tvg-name="TVN体育" tvg-logo="Logos/CH215.png" group-title="Japan IPTV",TVN体育
+https://live2.jpanttv.com/ch215/playlist.m3u8?token=M09j2xR79k9pjwoKt5mUNA&expires=1783475454
+
+#EXTINF:-1 tvg-name="TVN节目" tvg-logo="Logos/CH216.png" group-title="Japan IPTV",TVN节目
+https://live2.jpanttv.com/ch216/playlist.m3u8?token=213u0X0C3VyTzR9sxqRhgw&expires=1783475467
+
+#EXTINF:-1 tvg-name="J goif" tvg-logo="Logos/CH217.png" group-title="Japan IPTV",J goif
+https://live2.jpanttv.com/ch217/playlist.m3u8?token=aP2lE_OxB3KIha8Ig1GrHw&expires=1783475478
+
+#EXTINF:-1 tvg-name="SBS PLUS" tvg-logo="Logos/CH218.png" group-title="Japan IPTV",SBS PLUS
+https://live2.jpanttv.com/ch218/playlist.m3u8?token=oiTxeKFinMur8UHeB-B68A&expires=1783475490
+
+#EXTINF:-1 tvg-name="富士电视台" tvg-logo="Logos/JP6.png" group-title="Japan IPTV",富士电视台
+https://live1.jpanttv.com/jp6/playlist.m3u8?token=-ET7czBkocGXJ95hvPsSEg&expires=1783468620#EXTINF:-1 tvg-name="日本电视台" tvg-logo="Logos/JP4.png" group-title="Japan IPTV",日本电视台
+https://live1.jpanttv.com/jp4/playlist.m3u8?token=7xgbDOVIoiW_is-3fOAIkQ&expires=1783469311
+
+#EXTINF:-1 tvg-name="TBS" tvg-logo="Logos/JP5.png" group-title="Japan IPTV",TBS
+https://live1.jpanttv.com/jp5/playlist.m3u8?token=D8CKnsVEgbzUaJKeu5332A&expires=1783469322
+
+#EXTINF:-1 tvg-name="东京电视台" tvg-logo="Logos/JP8.png" group-title="Japan IPTV",东京电视台
+https://live1.jpanttv.com/jp8/playlist.m3u8?token=CCKN48QIZULMAVfir2oShQ&expires=1783469338
+
+#EXTINF:-1 tvg-name="东京电视台MX1" tvg-logo="Logos/JP9.png" group-title="Japan IPTV",东京电视台MX1
+https://live1.jpanttv.com/jp9/playlist.m3u8?token=jyuca7kk1ZG24fTVcZELig&expires=1783469374
+
+#EXTINF:-1 tvg-name="东京电视台MX2" tvg-logo="Logos/JP10.png" group-title="Japan IPTV",东京电视台MX2
+https://live1.jpanttv.com/jp10/playlist.m3u8?token=ZEAM8EfqWEAwUelOkKgVfg&expires=1783469392
+#EXTINF:-1 tvg-name="宝塚天空舞台" tvg-logo="Logos/JP81.png" group-title="Japan IPTV",宝塚天空舞台
+https://live2.jpanttv.com/jp81/playlist.m3u8?token=t_4Tfjvf7P_qdml3vlODhw&expires=1783469834
+
+#EXTINF:-1 tvg-name="MBS" tvg-logo="Logos/JP13.png" group-title="Japan IPTV",MBS
+https://live1.jpanttv.com/jp13/playlist.m3u8?token=ATRXUsFLseiJcLQKTxILdg&expires=1783470219
+
+#EXTINF:-1 tvg-name="ABC电视台" tvg-logo="Logos/JP14.png" group-title="Japan IPTV",ABC电视台
+https://live1.jpanttv.com/jp14/playlist.m3u8?token=KVo_G6T5RVi3cM5KzU7mfQ&expires=1783470233
+
+#EXTINF:-1 tvg-name="关西电视台" tvg-logo="Logos/JP15.png" group-title="Japan IPTV",关西电视台
+https://live1.jpanttv.com/jp15/playlist.m3u8?token=Cv66ajvrgDLJaC6QJUhqiw&expires=1783470246
+
+#EXTINF:-1 tvg-name="Ytv" tvg-logo="Logos/JP16.png" group-title="Japan IPTV",Ytv
+https://live1.jpanttv.com/jp16/playlist.m3u8?token=VHyx6t123PjBq4E7ruVtwg&expires=1783470259
+
+#EXTINF:-1 tvg-name="大阪电视台" tvg-logo="Logos/JP17.png" group-title="Japan IPTV",大阪电视台
+https://live1.jpanttv.com/jp17/playlist.m3u8?token=W5T-qPM2-nRwM2RpBimDFg&expires=1783470273
+
+#EXTINF:-1 tvg-name="BKS京都" tvg-logo="Logos/JP18.png" group-title="Japan IPTV",BKS京都
+https://live1.jpanttv.com/jp18/playlist.m3u8?token=WVfAmei1mpH3i0hLvUoNeg&expires=1783470285
+
+#EXTINF:-1 tvg-name="BS日本电视台" tvg-logo="Logos/JP27.png" group-title="Japan IPTV",BS日本电视台
+https://live1.jpanttv.com/jp27/playlist.m3u8?token=h4-JDTMXJtrcF_2fIaYkTw&expires=1783470795
+
+#EXTINF:-1 tvg-name="BS-TBS" tvg-logo="Logos/JP29.png" group-title="Japan IPTV",BS-TBS
+https://live1.jpanttv.com/jp29/playlist.m3u8?token=GnA-kihiNN7-l2_s4zRzDQ&expires=1783470815
+
+#EXTINF:-1 tvg-name="BS电视台东京分台" tvg-logo="Logos/JP30.png" group-title="Japan IPTV",BS电视台东京分台
+https://live1.jpanttv.com/jp30/playlist.m3u8?token=GWFRpapu-r5Z13TTims_DQ&expires=1783470837
+
+#EXTINF:-1 tvg-name="富士BS" tvg-logo="Logos/JP31.png" group-title="Japan IPTV",富士BS
+https://live1.jpanttv.com/jp31/playlist.m3u8?token=bQnWXwwjAvcOVOfaYmPgnQ&expires=1783470875
+#EXTM3U
+
+#EXTINF:-1 tvg-name="BS 10" tvg-logo="Logos/JP35.png" group-title="Japan IPTV",BS 10
+https://live1.jpanttv.com/jp35/playlist.m3u8?token=axqqI1L0ik-4MCaYAj0CrQ&expires=1783471110
+
+#EXTINF:-1 tvg-name="BS 10星空频道" tvg-logo="Logos/JP36.png" group-title="Japan IPTV",BS 10星空频道
+https://live1.jpanttv.com/jp36/playlist.m3u8?token=k3WZV9TeKpp0FGw0QRN79g&expires=1783471123
+
+#EXTINF:-1 tvg-name="BS 11" tvg-logo="Logos/JP37.png" group-title="Japan IPTV",BS 11
+https://live1.jpanttv.com/jp37/playlist.m3u8?token=hNdZ9_AnUnFy33lSg3gDWA&expires=1783471138
+
+#EXTINF:-1 tvg-name="BS 12" tvg-logo="Logos/JP38.png" group-title="Japan IPTV",BS 12
+https://live1.jpanttv.com/jp38/playlist.m3u8?token=89j1cxUcVNNee3jr0qz5IQ&expires=1783471150
+
+#EXTINF:-1 tvg-name="BS吉本" tvg-logo="Logos/JP39.png" group-title="Japan IPTV",BS吉本
+https://live1.jpanttv.com/jp39/playlist.m3u8?token=mBXdvECB4fL5lTHqEggiqw&expires=1783471166
+
+#EXTINF:-1 tvg-name="BS Animax" tvg-logo="Logos/JP41.png" group-title="Japan IPTV",BS Animax
+https://live1.jpanttv.com/jp41/playlist.m3u8?token=nCiC-oOP2d9r3MhnDDXbyQ&expires=1783471623
+
+#EXTINF:-1 tvg-name="BS 钓鱼" tvg-logo="Logos/JP46.png" group-title="Japan IPTV",BS 钓鱼
+https://live1.jpanttv.com/jp46/playlist.m3u8?token=52_1C0-jVTOymuRIpi-fEA&expires=1783471647
+
+#EXTINF:-1 tvg-name="BS日本电影频道" tvg-logo="Logos/JP48.png" group-title="Japan IPTV",BS日本电影频道
+https://live1.jpanttv.com/jp48/playlist.m3u8?token=VAYH25m6kjvALagePBCW1A&expires=1783471661
+
+#EXTINF:-1 tvg-name="J：COM BS" tvg-logo="Logos/JP50.png" group-title="Japan IPTV",J：COM BS
+https://live1.jpanttv.com/jp50/playlist.m3u8?token=D7uLvUkILIVVYKwU8mAw3Q&expires=1783471676
+
+#EXTINF:-1 tvg-name="绿色通道" tvg-logo="Logos/JP40.png" group-title="Japan IPTV",绿色通道
+https://live1.jpanttv.com/jp40/playlist.m3u8?token=zl_AsUcAzCoZb-R_YQyeZQ&expires=1783471937
+
+#EXTINF:-1 tvg-name="迪士尼频道" tvg-logo="Logos/JP49.png" group-title="Japan IPTV",迪士尼频道
+https://live1.jpanttv.com/jp49/playlist.m3u8?token=dxPb_Jf68KLA5O_wlvrsvg&expires=1783471959
+
+#EXTINF:-1 tvg-name="东映频道" tvg-logo="Logos/JP51.png" group-title="Japan IPTV",东映频道
+https://live1.jpanttv.com/jp51/playlist.m3u8?token=l5nFJfads_AbnqGelrDSwQ&expires=1783471979
+
+#EXTINF:-1 tvg-name="电影院" tvg-logo="Logos/JP54.png" group-title="Japan IPTV",电影院
+https://live2.jpanttv.com/jp54/playlist.m3u8?token=HI-9fhm7STB9kWZWLyHYLg&expires=1783472001
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Movie Plus" tvg-logo="Logos/JP55.png" group-title="Japan IPTV",Movie Plus
+https://live2.jpanttv.com/jp55/playlist.m3u8?token=VVby8JS8vqOKF4ZREaOxqA&expires=1783472205
+
+#EXTINF:-1 tvg-name="Super Drama" tvg-logo="Logos/JP56.png" group-title="Japan IPTV",Super Drama
+https://live2.jpanttv.com/jp56/playlist.m3u8?token=AQylvBUbXWADL7TT1ic6HQ&expires=1783472219
+
+#EXTINF:-1 tvg-name="行动频道" tvg-logo="Logos/JP57.png" group-title="Japan IPTV",行动频道
+https://live2.jpanttv.com/jp57/playlist.m3u8?token=4tmpKFnC49O-QsD8-j9_-Q&expires=1783472235
+
+#EXTINF:-1 tvg-name="Dlife" tvg-logo="Logos/JP58.png" group-title="Japan IPTV",Dlife
+https://live2.jpanttv.com/jp58/playlist.m3u8?token=lpgU4J5jc9NAxnN7WC3mjw&expires=1783472250
+
+#EXTINF:-1 tvg-name="LaLa TV" tvg-logo="Logos/JP59.png" group-title="Japan IPTV",LaLa TV
+https://live2.jpanttv.com/jp59/playlist.m3u8?token=xdOMyapwroqxokqpqUvMGQ&expires=1783472269
+#EXTINF:-1 tvg-name="神秘频道" tvg-logo="Logos/JP60.png" group-title="Japan IPTV",神秘频道
+https://live2.jpanttv.com/jp60/playlist.m3u8?token=2ndb_7mnneLMHBZDgCbFAw&expires=1783472619
+
+#EXTINF:-1 tvg-name="戏剧频道" tvg-logo="Logos/JP61.png" group-title="Japan IPTV",戏剧频道
+https://live2.jpanttv.com/jp61/playlist.m3u8?token=TfkAymhiSlRom9mFc4_NHA&expires=1783472632
+
+#EXTINF:-1 tvg-name="古装剧频道" tvg-logo="Logos/JP62.png" group-title="Japan IPTV",古装剧频道
+https://live2.jpanttv.com/jp62/playlist.m3u8?token=lWmQJt94z24mi_PZSiA3Eg&expires=1783472647
+
+#EXTINF:-1 tvg-name="家庭剧院" tvg-logo="Logos/JP63.png" group-title="Japan IPTV",家庭剧院
+https://live2.jpanttv.com/jp63/playlist.m3u8?token=ssa8TCMMQuXUNxaAULnASA&expires=1783472658
+
+#EXTINF:-1 tvg-name="银河频道" tvg-logo="Logos/JP73.png" group-title="Japan IPTV",银河频道
+https://live2.jpanttv.com/jp73/playlist.m3u8?token=kOPlag5toF_LrPipLkCvCA&expires=1783472886
+
+#EXTINF:-1 tvg-name="Me-Tele NEXT" tvg-logo="Logos/JP74.png" group-title="Japan IPTV",Me-Tele NEXT
+https://live2.jpanttv.com/jp74/playlist.m3u8?token=OkvZaeFDMhSPnaudXoMLgw&expires=1783472898
+
+#EXTINF:-1 tvg-name="旅游频道" tvg-logo="Logos/JP75.png" group-title="Japan IPTV",旅游频道
+https://live2.jpanttv.com/jp75/playlist.m3u8?token=YIAvCFr6kVmm6DGcfmD7gg&expires=1783472912
+
+#EXTINF:-1 tvg-name="铁路频道" tvg-logo="Logos/JP76.png" group-title="Japan IPTV",铁路频道
+https://live2.jpanttv.com/jp76/playlist.m3u8?token=oaKhahqF2b9Q1P8Zv2E84g&expires=1783472927
+
+#EXTINF:-1 tvg-name="格斗武士频道" tvg-logo="Logos/JP77.png" group-title="Japan IPTV",格斗武士频道
+https://live2.jpanttv.com/jp77/playlist.m3u8?token=UTpHkSAWxL7dTarF6n5xGg&expires=1783472948
+
+#EXTINF:-1 tvg-name="天空A" tvg-logo="Logos/JP78.png" group-title="Japan IPTV",天空A
+https://live2.jpanttv.com/jp78/playlist.m3u8?token=Rlhm9_-7r4uZFe7ua0CNew&expires=1783473260
+
+#EXTINF:-1 tvg-name="GAO RA" tvg-logo="Logos/JP79.png" group-title="Japan IPTV",GAO RA
+https://live2.jpanttv.com/jp79/playlist.m3u8?token=pe8H3DPjOno9w3V5wvpERg&expires=1783473271
+
+#EXTINF:-1 tvg-name="高尔夫网络" tvg-logo="Logos/JP82.png" group-title="Japan IPTV",高尔夫网络
+https://live2.jpanttv.com/jp82/playlist.m3u8?token=2d5GO2q7h0SJQnjnPDMFnA&expires=1783473294
+
+#EXTINF:-1 tvg-name="Kids Station " tvg-logo="Logos/JP90.png" group-title="Japan IPTV",Kids Station
+https://live2.jpanttv.com/jp90/playlist.m3u8?token=oRhiXDcUEaGhYhVLzYkSmg&expires=1783474252
+
+#EXTINF:-1 tvg-name="AT-X" tvg-logo="Logos/JP91.png" group-title="Japan IPTV",AT-X
+https://live2.jpanttv.com/jp91/playlist.m3u8?token=uFbp5hz_axGhewwjAx5NVw&expires=1783474262
+
+#EXTINF:-1 tvg-name="卡通频道" tvg-logo="Logos/JP92.png" group-title="Japan IPTV",卡通频道
+https://live2.jpanttv.com/jp92/playlist.m3u8?token=SrauQhms0wA_wvqZvKSGiw&expires=1783474275
+
+#EXTINF:-1 tvg-name="迪士尼少儿频道" tvg-logo="Logos/JP93.png" group-title="Japan IPTV",迪士尼少儿频道
+https://live2.jpanttv.com/jp93/playlist.m3u8?token=Ade4FYNOAN-FGjZDI_tU1A&expires=1783474287
+
+#EXTINF:-1 tvg-name="历史频道" tvg-logo="Logos/JP94.png" group-title="Japan IPTV",历史频道
+https://live2.jpanttv.com/jp94/playlist.m3u8?token=1-cim2Mza_UwPD7ramCk_w&expires=1783474542
+
+#EXTINF:-1 tvg-name="国家地理" tvg-logo="Logos/JP95.png" group-title="Japan IPTV",国家地理
+https://live2.jpanttv.com/jp95/playlist.m3u8?token=fKW-3VODvrrsJduBjxAHcg&expires=1783474555
+
+#EXTINF:-1 tvg-name="探索频道" tvg-logo="Logos/JP96.png" group-title="Japan IPTV",探索频道
+https://live2.jpanttv.com/jp96/playlist.m3u8?token=B44Otoml9mGg_h-ycvzkZA&expires=1783474567
+
+#EXTINF:-1 tvg-name="动物星球" tvg-logo="Logos/JP97.png" group-title="Japan IPTV",动物星球
+https://live2.jpanttv.com/jp97/playlist.m3u8?token=sJ9z01rfC0wnYfZ9c7Vrng&expires=1783474578
+
+#EXTINF:-1 tvg-name="TBS新闻" tvg-logo="Logos/JP99.png" group-title="Japan IPTV",TBS新闻
+https://live2.jpanttv.com/jp99/playlist.m3u8?token=xeeD_aCgF8ZZrx0fU46cxg&expires=1783474783
+
+#EXTINF:-1 tvg-name="去和将棋频道" tvg-logo="Logos/JP100.png" group-title="Japan IPTV",去和将棋频道
+https://live2.jpanttv.com/jp100/playlist.m3u8?token=Wux0G3ggONVLDgzdVt1FWQ&expires=1783474813
+
+#EXTINF:-1 tvg-name="体育频道+1" tvg-logo="Logos/JP101.png" group-title="Japan IPTV",体育频道+1
+https://live2.jpanttv.com/jp101/playlist.m3u8?token=ZcERQYrLEv5gx5C50zhX7A&expires=1783474826
+
+#EXTINF:-1 tvg-name="太阳电视台" tvg-logo="Logos/CH201.png" group-title="Japan IPTV",太阳电视台
+https://live2.jpanttv.com/ch201/playlist.m3u8?token=KQtpTnb2QZ8aexhjhu7MqA&expires=1783474842
+
+#EXTINF:-1 tvg-name="J SPORTS 1" tvg-logo="Logos/JP42.png" group-title="Japan IPTV",J SPORTS 1
+https://live1.jpanttv.com/jp42/playlist.m3u8?token=veKJoj12O7vabA2VJxHmsA&expires=1783475124
+
+#EXTINF:-1 tvg-name="J SPORTS 2" tvg-logo="Logos/JP43.png" group-title="Japan IPTV",J SPORTS 2
+https://live1.jpanttv.com/jp43/playlist.m3u8?token=cqZ_AT6bWcT6vJBobRCyiA&expires=1783475134
+
+#EXTINF:-1 tvg-name="J SPORTS 3" tvg-logo="Logos/JP44.png" group-title="Japan IPTV",J SPORTS 3
+https://live1.jpanttv.com/jp44/playlist.m3u8?token=lOX5I29hhNlMbQ_BGiqFog&expires=1783475144
+
+#EXTINF:-1 tvg-name="J SPORTS 4" tvg-logo="Logos/JP45.png" group-title="Japan IPTV",J SPORTS 4
+https://live1.jpanttv.com/jp45/playlist.m3u8?token=QnLTlbuex6LJgpQtjGaK-w&expires=1783475156
+
